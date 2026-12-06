@@ -45,3 +45,34 @@ htmlcov/
 
 # Temp files
 commit_msg.txt
+
+# --- AUTO-BACKUP SAFETY RULES ---
+node_modules/
+vendor/
+.next/
+out/
+dist/
+build/
+__pycache__/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.iso
+*.exe
+*.msi
+*.sql
+*.bak
+*.log
+*.mp4
+*.mov
+*.avi
+.DS_Store
+Thumbs.db
